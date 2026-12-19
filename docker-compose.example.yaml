@@ -1,0 +1,8 @@
+# Copy to docker-compose.yaml, then run once (e.g. from cron): docker compose run --rm bot
+services:
+  bot:
+    build: .
+    image: slack-games-bot
+    env_file: .env
+    volumes:
+      - ./config.yaml:/app/config.yaml:ro

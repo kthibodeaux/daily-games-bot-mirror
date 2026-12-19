@@ -1,0 +1,11 @@
+# Channel ID (channel details > About > bottom). The bot must be invited: /invite @botname
+channel: xxxxxx
+
+# One post per game, in this order, formatted as a link: "Wordle 1/5"
+games:
+  - name: Wordle
+    url: https://www.nytimes.com/games/wordle
+  - name: Connections
+    url: https://www.nytimes.com/games/connections
+  - name: Paint Swirl
+    url: https://paintswirl.com/
