@@ -1,7 +1,11 @@
 # Channel ID (channel details > About > bottom). The bot must be invited: /invite @botname
 channel: xxxxxx
 
-# One post per game, in this order, formatted as a link: "Wordle 1/5"
+# Reply posted under each game to start a thread (default: "Post your results in this thread").
+# A game can override it with its own thread_reply.
+thread_reply: "Post your results in this thread"
+
+# One post per game, in this order, e.g. "Wordle 1/5 :thread:" with "Wordle" linked
 games:
   - name: Wordle
     url: https://www.nytimes.com/games/wordle
